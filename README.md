@@ -1,16 +1,13 @@
-## Hi there 👋
+## PwnPrime103 — nice to meet you 👋
 
-<!--
-**PwnPrime103/PwnPrime103** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer interested in simple tools and pragmatic development. Based in Vietnam.
 
-Here are some ideas to get you started:
+- usually building small tools nobody asked for
+- reading docs more than books lately
+- probably overthinking a database schema right now
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=PwnPrime103&hide_border=true&theme=github" alt="Contribution graph" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=PwnPrime103&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=synthwave" alt="PwnPrime103 GitHub stats" />
+
+<img src="https://img.shields.io/badge/TypeScript-39d353?style=for-the-badge&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Express-39d353?style=for-the-badge&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/Node.js-39d353?style=for-the-badge&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/SQLite-39d353?style=for-the-badge&logoColor=white" alt="SQLite" />
